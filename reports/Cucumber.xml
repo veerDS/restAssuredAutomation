@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite errors="0" failures="0" name="io.cucumber.core.plugin.JUnitFormatter" skipped="0" tests="3" time="6.39">
+    <testcase classname="create  new booking with multiple test data" name="Create multiple new bookings" time="3.522">
+        <system-out><![CDATA[Given user has base url "https://restful-booker.herokuapp.com"..............passed
+When user configure header "Content-Type" with value "application/json".....passed
+And user create new booking with following payload and attaches to the request body:.passed
+And preforms POST action for endpoint "/booking"............................passed
+Then verify statuscode is 200...............................................passed
+And verify booking API response body  at "booking.firstname" is equal to "string" value "yash".passed
+And verify booking API response body  at "booking.totalprice" is equal to "int" value "1000".passed
+And verify booking API response body  at "booking.bookingdates.checkin" is equal to "string" value "2024-03-25".passed
+]]></system-out>
+    </testcase>
+    <testcase classname="create  new booking with multiple test data" name="Create multiple new bookings 2" time="1.296">
+        <system-out><![CDATA[Given user has base url "https://restful-booker.herokuapp.com"..............passed
+When user configure header "Content-Type" with value "application/json".....passed
+And user create new booking with following payload and attaches to the request body:.passed
+And preforms POST action for endpoint "/booking"............................passed
+Then verify statuscode is 200...............................................passed
+And verify booking API response body  at "booking.firstname" is equal to "string" value "google".passed
+And verify booking API response body  at "booking.totalprice" is equal to "int" value "1500".passed
+And verify booking API response body  at "booking.bookingdates.checkin" is equal to "string" value "2025-04-25".passed
+]]></system-out>
+    </testcase>
+    <testcase classname="create  new booking with multiple test data" name="Create multiple new bookings 3" time="1.32">
+        <system-out><![CDATA[Given user has base url "https://restful-booker.herokuapp.com"..............passed
+When user configure header "Content-Type" with value "application/json".....passed
+And user create new booking with following payload and attaches to the request body:.passed
+And preforms POST action for endpoint "/booking"............................passed
+Then verify statuscode is 200...............................................passed
+And verify booking API response body  at "booking.firstname" is equal to "string" value "apple".passed
+And verify booking API response body  at "booking.totalprice" is equal to "int" value "2000".passed
+And verify booking API response body  at "booking.bookingdates.checkin" is equal to "string" value "2026-05-25".passed
+]]></system-out>
+    </testcase>
+</testsuite>

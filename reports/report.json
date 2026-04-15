@@ -1,0 +1,719 @@
+[
+  {
+    "line": 4,
+    "elements": [
+      {
+        "start_timestamp": "2023-10-07T09:44:29.084Z",
+        "before": [
+          {
+            "result": {
+              "duration": 304167400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "com.definations.CucumberHooks.beforeEveryScenario(io.cucumber.java.Scenario)"
+            }
+          },
+          {
+            "result": {
+              "duration": 989600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "com.definations.CucumberHooks.beforeAll()"
+            }
+          }
+        ],
+        "line": 21,
+        "name": "Create multiple new bookings",
+        "description": "",
+        "id": "create--new-booking-with-multiple-test-data;create-multiple-new-bookings;;2",
+        "after": [
+          {
+            "result": {
+              "duration": 2989200,
+              "status": "passed"
+            },
+            "match": {
+              "location": "com.definations.CucumberHooks.executeAtEndOfScenario(io.cucumber.java.Scenario)"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 7724600,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "user has base url \"https://restful-booker.herokuapp.com\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"https://restful-booker.herokuapp.com\"",
+                  "offset": 18
+                }
+              ],
+              "location": "com.definations.MostSimpleGetRequest.userHasBaseUrl(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 269037400,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "user configure header \"Content-Type\" with value \"application/json\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Content-Type\"",
+                  "offset": 22
+                },
+                {
+                  "val": "\"application/json\"",
+                  "offset": 48
+                }
+              ],
+              "location": "com.definations.SimplePostRequest.userConfigureHeaderWithValue(java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 303521200,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "user create new booking with following payload and attaches to the request body:",
+            "match": {
+              "location": "com.definations.Chapter3APIChainingFeatureSteps.createPayload(io.cucumber.datatable.DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "firstname",
+                  "lastname",
+                  "totalprice",
+                  "depositpaid",
+                  "additionalneeds",
+                  "checkin",
+                  "checkout"
+                ]
+              },
+              {
+                "cells": [
+                  "yash",
+                  "technologies",
+                  "1000",
+                  "true",
+                  "breakfast",
+                  "2024-03-25",
+                  "2024-03-30"
+                ]
+              }
+            ],
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2023682100,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "preforms POST action for endpoint \"/booking\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"/booking\"",
+                  "offset": 34
+                }
+              ],
+              "location": "com.definations.SimplePostRequest.iPreformPOSTActionForEndpoint(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 14949300,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "verify statuscode is 200",
+            "match": {
+              "arguments": [
+                {
+                  "val": "200",
+                  "offset": 21
+                }
+              ],
+              "location": "com.definations.SimplePostRequest.verifyStatuscodeIs(java.lang.Integer)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 478571800,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "verify booking API response body  at \"booking.firstname\" is equal to \"string\" value \"yash\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"booking.firstname\"",
+                  "offset": 37
+                },
+                {
+                  "val": "\"string\"",
+                  "offset": 69
+                },
+                {
+                  "val": "\"yash\"",
+                  "offset": 84
+                }
+              ],
+              "location": "com.definations.Chapter3APIChainingFeatureSteps.verifyBookingAPIResponseBody(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 14728400,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "verify booking API response body  at \"booking.totalprice\" is equal to \"int\" value \"1000\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"booking.totalprice\"",
+                  "offset": 37
+                },
+                {
+                  "val": "\"int\"",
+                  "offset": 70
+                },
+                {
+                  "val": "\"1000\"",
+                  "offset": 82
+                }
+              ],
+              "location": "com.definations.Chapter3APIChainingFeatureSteps.verifyBookingAPIResponseBody(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 12054200,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "verify booking API response body  at \"booking.bookingdates.checkin\" is equal to \"string\" value \"2024-03-25\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"booking.bookingdates.checkin\"",
+                  "offset": 37
+                },
+                {
+                  "val": "\"string\"",
+                  "offset": 80
+                },
+                {
+                  "val": "\"2024-03-25\"",
+                  "offset": 95
+                }
+              ],
+              "location": "com.definations.Chapter3APIChainingFeatureSteps.verifyBookingAPIResponseBody(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@multiPost"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2023-10-07T09:44:32.641Z",
+        "before": [
+          {
+            "result": {
+              "duration": 996600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "com.definations.CucumberHooks.beforeEveryScenario(io.cucumber.java.Scenario)"
+            }
+          },
+          {
+            "result": {
+              "duration": 996000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "com.definations.CucumberHooks.beforeAll()"
+            }
+          }
+        ],
+        "line": 22,
+        "name": "Create multiple new bookings",
+        "description": "",
+        "id": "create--new-booking-with-multiple-test-data;create-multiple-new-bookings;;3",
+        "after": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "match": {
+              "location": "com.definations.CucumberHooks.executeAtEndOfScenario(io.cucumber.java.Scenario)"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "user has base url \"https://restful-booker.herokuapp.com\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"https://restful-booker.herokuapp.com\"",
+                  "offset": 18
+                }
+              ],
+              "location": "com.definations.MostSimpleGetRequest.userHasBaseUrl(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 27988000,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "user configure header \"Content-Type\" with value \"application/json\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Content-Type\"",
+                  "offset": 22
+                },
+                {
+                  "val": "\"application/json\"",
+                  "offset": 48
+                }
+              ],
+              "location": "com.definations.SimplePostRequest.userConfigureHeaderWithValue(java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 997200,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "user create new booking with following payload and attaches to the request body:",
+            "match": {
+              "location": "com.definations.Chapter3APIChainingFeatureSteps.createPayload(io.cucumber.datatable.DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "firstname",
+                  "lastname",
+                  "totalprice",
+                  "depositpaid",
+                  "additionalneeds",
+                  "checkin",
+                  "checkout"
+                ]
+              },
+              {
+                "cells": [
+                  "google",
+                  "group",
+                  "1500",
+                  "true",
+                  "lunch",
+                  "2025-04-25",
+                  "2025-04-30"
+                ]
+              }
+            ],
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1227473700,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "preforms POST action for endpoint \"/booking\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"/booking\"",
+                  "offset": 34
+                }
+              ],
+              "location": "com.definations.SimplePostRequest.iPreformPOSTActionForEndpoint(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1990400,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "verify statuscode is 200",
+            "match": {
+              "arguments": [
+                {
+                  "val": "200",
+                  "offset": 21
+                }
+              ],
+              "location": "com.definations.SimplePostRequest.verifyStatuscodeIs(java.lang.Integer)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 8968100,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "verify booking API response body  at \"booking.firstname\" is equal to \"string\" value \"google\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"booking.firstname\"",
+                  "offset": 37
+                },
+                {
+                  "val": "\"string\"",
+                  "offset": 69
+                },
+                {
+                  "val": "\"google\"",
+                  "offset": 84
+                }
+              ],
+              "location": "com.definations.Chapter3APIChainingFeatureSteps.verifyBookingAPIResponseBody(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 10597500,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "verify booking API response body  at \"booking.totalprice\" is equal to \"int\" value \"1500\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"booking.totalprice\"",
+                  "offset": 37
+                },
+                {
+                  "val": "\"int\"",
+                  "offset": 70
+                },
+                {
+                  "val": "\"1500\"",
+                  "offset": 82
+                }
+              ],
+              "location": "com.definations.Chapter3APIChainingFeatureSteps.verifyBookingAPIResponseBody(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 9966300,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "verify booking API response body  at \"booking.bookingdates.checkin\" is equal to \"string\" value \"2025-04-25\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"booking.bookingdates.checkin\"",
+                  "offset": 37
+                },
+                {
+                  "val": "\"string\"",
+                  "offset": 80
+                },
+                {
+                  "val": "\"2025-04-25\"",
+                  "offset": 95
+                }
+              ],
+              "location": "com.definations.Chapter3APIChainingFeatureSteps.verifyBookingAPIResponseBody(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@multiPost"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2023-10-07T09:44:33.950Z",
+        "before": [
+          {
+            "result": {
+              "duration": 915100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "com.definations.CucumberHooks.beforeEveryScenario(io.cucumber.java.Scenario)"
+            }
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "match": {
+              "location": "com.definations.CucumberHooks.beforeAll()"
+            }
+          }
+        ],
+        "line": 23,
+        "name": "Create multiple new bookings",
+        "description": "",
+        "id": "create--new-booking-with-multiple-test-data;create-multiple-new-bookings;;4",
+        "after": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "match": {
+              "location": "com.definations.CucumberHooks.executeAtEndOfScenario(io.cucumber.java.Scenario)"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 419900,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "user has base url \"https://restful-booker.herokuapp.com\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"https://restful-booker.herokuapp.com\"",
+                  "offset": 18
+                }
+              ],
+              "location": "com.definations.MostSimpleGetRequest.userHasBaseUrl(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 3187600,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "user configure header \"Content-Type\" with value \"application/json\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Content-Type\"",
+                  "offset": 22
+                },
+                {
+                  "val": "\"application/json\"",
+                  "offset": 48
+                }
+              ],
+              "location": "com.definations.SimplePostRequest.userConfigureHeaderWithValue(java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "user create new booking with following payload and attaches to the request body:",
+            "match": {
+              "location": "com.definations.Chapter3APIChainingFeatureSteps.createPayload(io.cucumber.datatable.DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "firstname",
+                  "lastname",
+                  "totalprice",
+                  "depositpaid",
+                  "additionalneeds",
+                  "checkin",
+                  "checkout"
+                ]
+              },
+              {
+                "cells": [
+                  "apple",
+                  "inc",
+                  "2000",
+                  "true",
+                  "dinner",
+                  "2026-05-25",
+                  "2026-05-30"
+                ]
+              }
+            ],
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1281715200,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "preforms POST action for endpoint \"/booking\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"/booking\"",
+                  "offset": 34
+                }
+              ],
+              "location": "com.definations.SimplePostRequest.iPreformPOSTActionForEndpoint(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 996800,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "verify statuscode is 200",
+            "match": {
+              "arguments": [
+                {
+                  "val": "200",
+                  "offset": 21
+                }
+              ],
+              "location": "com.definations.SimplePostRequest.verifyStatuscodeIs(java.lang.Integer)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 10086100,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "verify booking API response body  at \"booking.firstname\" is equal to \"string\" value \"apple\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"booking.firstname\"",
+                  "offset": 37
+                },
+                {
+                  "val": "\"string\"",
+                  "offset": 69
+                },
+                {
+                  "val": "\"apple\"",
+                  "offset": 84
+                }
+              ],
+              "location": "com.definations.Chapter3APIChainingFeatureSteps.verifyBookingAPIResponseBody(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 7543100,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "verify booking API response body  at \"booking.totalprice\" is equal to \"int\" value \"2000\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"booking.totalprice\"",
+                  "offset": 37
+                },
+                {
+                  "val": "\"int\"",
+                  "offset": 70
+                },
+                {
+                  "val": "\"2000\"",
+                  "offset": 82
+                }
+              ],
+              "location": "com.definations.Chapter3APIChainingFeatureSteps.verifyBookingAPIResponseBody(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 9965000,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "verify booking API response body  at \"booking.bookingdates.checkin\" is equal to \"string\" value \"2026-05-25\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"booking.bookingdates.checkin\"",
+                  "offset": 37
+                },
+                {
+                  "val": "\"string\"",
+                  "offset": 80
+                },
+                {
+                  "val": "\"2026-05-25\"",
+                  "offset": 95
+                }
+              ],
+              "location": "com.definations.Chapter3APIChainingFeatureSteps.verifyBookingAPIResponseBody(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@multiPost"
+          }
+        ]
+      }
+    ],
+    "name": "create  new booking with multiple test data",
+    "description": "",
+    "id": "create--new-booking-with-multiple-test-data",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/features/Chapter5PostRequestWith%20MultipleTestData.feature",
+    "tags": []
+  }
+]

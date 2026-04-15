@@ -1,0 +1,104 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "message": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "firstName": {
+          "type": "string"
+        },
+        "lastName": {
+          "type": "string"
+        },
+        "age": {
+          "type": "integer"
+        },
+        "email": {
+          "type": "string"
+        },
+        "class": {
+          "type": "integer"
+        },
+        "students": {
+          "type": "array",
+          "items": [
+            {
+              "type": "object",
+              "properties": {
+                "studentid": {
+                  "type": "integer"
+                },
+                "firstName": {
+                  "type": "string"
+                },
+                "lastName": {
+                  "type": "string"
+                },
+                "age": {
+                  "type": "integer"
+                },
+                "gender": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "studentid",
+                "firstName",
+                "lastName",
+                "age",
+                "gender"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "studentid": {
+                  "type": "integer"
+                },
+                "firstName": {
+                  "type": "string"
+                },
+                "lastName": {
+                  "type": "string"
+                },
+                "age": {
+                  "type": "integer"
+                },
+                "gender": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "studentid",
+                "firstName",
+                "lastName",
+                "age",
+                "gender"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "firstName",
+        "lastName",
+        "age",
+        "email",
+        "class",
+        "students"
+      ]
+    }
+  },
+  "required": [
+    "message",
+    "data"
+  ]
+}

@@ -1,0 +1,29 @@
+2023-10-23T16:15:26,716 [main] INFO  (EndToEndAPITest.java:25) - e2eAPIRequest test execution started...
+2023-10-23T16:15:34,787 [main] INFO  (EndToEndAPITest.java:115) - e2eAPIRequest test execution ended...
+2023-10-23T16:20:28,912 [main] INFO  (EndToEndAPITest.java:25) - e2eAPIRequest test execution started...
+2023-10-23T16:20:31,759 [main] INFO  (EndToEndAPITest.java:47) - {
+    "bookingid": 4835,
+    "booking": {
+        "firstname": "yashians",
+        "lastname": "@pune",
+        "totalprice": 1000,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2025-01-01",
+            "checkout": "2025-01-01"
+        },
+        "additionalneeds": "super breakfast"
+    }
+}
+2023-10-23T16:20:35,890 [main] INFO  (EndToEndAPITest.java:99) - {
+    "firstname": "yash@magarpattaoffice",
+    "lastname": "@pune",
+    "totalprice": 1000,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2025-01-01",
+        "checkout": "2025-01-01"
+    },
+    "additionalneeds": "super breakfast"
+}
+2023-10-23T16:20:37,096 [main] INFO  (EndToEndAPITest.java:120) - e2eAPIRequest test execution ended...

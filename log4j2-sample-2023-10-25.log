@@ -1,0 +1,169 @@
+2023-10-25T14:24:21,779 [main] INFO  (EndToEndAPITest.java:25) - e2eAPIRequest test execution started...
+2023-10-25T14:24:25,518 [main] INFO  (EndToEndAPITest.java:47) - {
+    "bookingid": 1267,
+    "booking": {
+        "firstname": "yashians",
+        "lastname": "@pune",
+        "totalprice": 1000,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2025-01-01",
+            "checkout": "2025-01-01"
+        },
+        "additionalneeds": "super breakfast"
+    }
+}
+2023-10-25T14:24:29,794 [main] INFO  (EndToEndAPITest.java:99) - {
+    "firstname": "yash@magarpattaoffice",
+    "lastname": "@pune",
+    "totalprice": 1000,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2025-01-01",
+        "checkout": "2025-01-01"
+    },
+    "additionalneeds": "super breakfast"
+}
+2023-10-25T14:24:31,013 [main] INFO  (EndToEndAPITest.java:120) - e2eAPIRequest test execution ended...
+2023-10-25T14:28:51,495 [main] INFO  (EndToEndAPITest.java:25) - e2eAPIRequest test execution started...
+2023-10-25T14:28:54,281 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T14:28:54,331 [main] INFO  (EndToEndAPITest.java:47) - {
+    "bookingid": 3772,
+    "booking": {
+        "firstname": "yashians",
+        "lastname": "@pune",
+        "totalprice": 1000,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2025-01-01",
+            "checkout": "2025-01-01"
+        },
+        "additionalneeds": "super breakfast"
+    }
+}
+2023-10-25T14:28:56,102 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T14:28:57,256 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T14:28:58,513 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T14:28:58,543 [main] INFO  (EndToEndAPITest.java:99) - {
+    "firstname": "yash@magarpattaoffice",
+    "lastname": "@pune",
+    "totalprice": 1000,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2025-01-01",
+        "checkout": "2025-01-01"
+    },
+    "additionalneeds": "super breakfast"
+}
+2023-10-25T14:29:00,253 [main] INFO  (RestAssuredListener.java:31) - my status code is 201
+2023-10-25T14:29:00,257 [main] INFO  (EndToEndAPITest.java:120) - e2eAPIRequest test execution ended...
+2023-10-25T14:31:46,076 [main] INFO  (EndToEndAPITest.java:25) - e2eAPIRequest test execution started...
+2023-10-25T14:31:49,050 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T14:31:49,113 [main] INFO  (EndToEndAPITest.java:48) - {
+    "bookingid": 5420,
+    "booking": {
+        "firstname": "yashians",
+        "lastname": "@pune",
+        "totalprice": 1000,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2025-01-01",
+            "checkout": "2025-01-01"
+        },
+        "additionalneeds": "super breakfast"
+    }
+}
+2023-10-25T14:31:50,896 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T14:31:52,075 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T14:31:53,306 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T14:31:53,345 [main] INFO  (EndToEndAPITest.java:102) - {
+    "firstname": "yash@magarpattaoffice",
+    "lastname": "@pune",
+    "totalprice": 1000,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2025-01-01",
+        "checkout": "2025-01-01"
+    },
+    "additionalneeds": "super breakfast"
+}
+2023-10-25T14:31:54,580 [main] INFO  (RestAssuredListener.java:31) - my status code is 201
+2023-10-25T14:31:54,581 [main] INFO  (EndToEndAPITest.java:123) - e2eAPIRequest test execution ended...
+2023-10-25T14:37:16,276 [main] INFO  (EndToEndAPITest.java:25) - e2eAPIRequest test execution started...
+2023-10-25T14:37:19,020 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T14:37:19,072 [main] INFO  (EndToEndAPITest.java:47) - aaaaaaaaaaaaaaaaaaaaaa  {
+    "bookingid": 8601,
+    "booking": {
+        "firstname": "yashians",
+        "lastname": "@pune",
+        "totalprice": 1000,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2025-01-01",
+            "checkout": "2025-01-01"
+        },
+        "additionalneeds": "super breakfast"
+    }
+}
+2023-10-25T14:37:20,833 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T14:37:22,058 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T14:37:23,243 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T14:37:23,271 [main] INFO  (EndToEndAPITest.java:101) - {
+    "firstname": "yash@magarpattaoffice",
+    "lastname": "@pune",
+    "totalprice": 1000,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2025-01-01",
+        "checkout": "2025-01-01"
+    },
+    "additionalneeds": "super breakfast"
+}
+2023-10-25T14:37:24,483 [main] INFO  (RestAssuredListener.java:31) - my status code is 201
+2023-10-25T14:37:24,484 [main] INFO  (EndToEndAPITest.java:122) - e2eAPIRequest test execution ended...
+2023-10-25T15:25:56,895 [main] INFO  (EndToEndAPITest.java:25) - e2eAPIRequest test execution started...
+2023-10-25T15:25:59,576 [main] INFO  (RestAssuredListener.java:31) - my status code is 500
+2023-10-25T15:25:59,601 [main] INFO  (RestAssuredListener.java:34) - 
+ Method =>POST
+ URI => https://restful-booker.herokuapp.com/booking
+ Request body => 
+ Response body => Internal Server Error
+2023-10-25T15:58:42,323 [main] INFO  (EndToEndAPITest.java:25) - e2eAPIRequest test execution started...
+2023-10-25T15:58:45,322 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T15:58:45,386 [main] INFO  (EndToEndAPITest.java:47) - aaaaaaaaaaaaaaaaaaaaaa  {
+    "bookingid": 3885,
+    "booking": {
+        "firstname": "yashians",
+        "lastname": "@pune",
+        "totalprice": 1000,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2025-01-01",
+            "checkout": "2025-01-01"
+        },
+        "additionalneeds": "super breakfast"
+    }
+}
+2023-10-25T15:58:47,257 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T15:58:48,462 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T15:58:49,644 [main] INFO  (RestAssuredListener.java:31) - my status code is 200
+2023-10-25T15:58:49,692 [main] INFO  (EndToEndAPITest.java:99) - {
+    "firstname": "yash@magarpattaoffice",
+    "lastname": "@pune",
+    "totalprice": 1000,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2025-01-01",
+        "checkout": "2025-01-01"
+    },
+    "additionalneeds": "super breakfast"
+}
+2023-10-25T15:58:50,955 [main] INFO  (RestAssuredListener.java:31) - my status code is 201
+2023-10-25T15:58:50,959 [main] INFO  (EndToEndAPITest.java:120) - e2eAPIRequest test execution ended...
+2023-10-25T16:01:23,488 [main] INFO  (EndToEndAPITest.java:25) - e2eAPIRequest test execution started...
+2023-10-25T16:01:26,534 [main] INFO  (RestAssuredListener.java:31) - my status code is 500
+2023-10-25T16:01:26,576 [main] INFO  (RestAssuredListener.java:34) - 
+ Method =>POST
+ URI => https://restful-booker.herokuapp.com/booking
+ Request body => 
+ Response body => Internal Server Error
